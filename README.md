@@ -1,95 +1,86 @@
-# 👋 Hello, I'm Anas Ahmad
+<div align="center">
 
-## 👨‍🎓 About Me
-I'm a **Computer Engineering student** with strong interest in **cyber security**, **software development**, and **databases**.  
-I enjoy building tools, exploring vulnerabilities, and improving my problem-solving skills.
+# Anas Khamaysa
 
----
+**Computer Engineer · Cybersecurity · Software Development**
 
-## 🏅 Badges & Skills
+Building software with security in mind, exploring networks, and learning through hands-on projects.
 
-### 🔹 Programming
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?&style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?&style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?&style=for-the-badge&logo=c-sharp&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?&style=for-the-badge&logo=php&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-a-a-khamaysa-1a17b33a6)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnasKhamaysa?tab=repositories)
 
-### 🔹 Databases
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?&style=for-the-badge&logo=mysql&logoColor=white)
-[![Oracle](https://img.shields.io/badge/Oracle_DB_Certificate-%23F80000.svg?&style=for-the-badge&logo=oracle&logoColor=white)](https://github.com/AnasKhamaysa/Oracle-certificate.git)
-
-### 🔹 Operating Systems / Tools
-![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?&style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-%230078D6.svg?&style=for-the-badge&logo=windows&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-%23007ACC.svg?&style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05032.svg?&style=for-the-badge&logo=git&logoColor=white)
+</div>
 
 ---
 
-## 🌍 Languages
-![Arabic](https://img.shields.io/badge/Arabic-Native-green?style=for-the-badge)
-![English](https://img.shields.io/badge/English-Good-blue?style=for-the-badge)
-![Turkish](https://img.shields.io/badge/Turkish-Basic-red?style=for-the-badge)
+## `$ whoami`
+
+I'm a computer engineer focused on cybersecurity and software development. I'm interested in how systems work, how vulnerabilities arise, and how to build safer applications.
+
+- **Security:** Secure coding, vulnerability analysis, and network security.
+- **Development:** Desktop applications, web development, and databases.
+- **Currently exploring:** Penetration testing and practical security projects.
+- **Languages:** Arabic, English, and Turkish.
+
+## Technical toolkit
+
+**Programming & development**
+
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC)
+![C#](https://img.shields.io/badge/C%23-161B22?style=flat-square&logo=dotnet&logoColor=9458DE)
+![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=F89820)
+![PHP](https://img.shields.io/badge/PHP-161B22?style=flat-square&logo=php&logoColor=777BB4)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=62B9E8)
+![Oracle](https://img.shields.io/badge/Oracle-161B22?style=flat-square&logoColor=F80000)
+
+**Systems & tools**
+
+![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
+![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logoColor=0078D4)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
+![VS Code](https://img.shields.io/badge/VS%20Code-161B22?style=flat-square&logoColor=007ACC)
+![.NET](https://img.shields.io/badge/.NET-161B22?style=flat-square&logo=dotnet&logoColor=9458DE)
+
+## Selected projects
+
+| Project | Description | Technology |
+|---|---|---|
+| [Bus Booking Management System](https://github.com/AnasKhamaysa/BusBooking_Windows_Form) | Desktop reservation system with seat selection and booking management. | C#, .NET, SQLite |
+| [Data Communication Project](https://github.com/AnasKhamaysa/Data-communication-project) | Project related to data communication. | PHP |
+| [Car Price Prediction](https://github.com/AnasKhamaysa/ML_Car_Price_Prediction) | Machine learning project exploring vehicle price prediction. | Jupyter Notebook |
+| [Online CV](https://github.com/AnasKhamaysa/cv) | Web-based CV repository. | HTML |
+
+[View all repositories →](https://github.com/AnasKhamaysa?tab=repositories)
+
+## Certifications
+
+- [Oracle certificate](https://github.com/AnasKhamaysa/Oracle-certificate)
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnasKhamaysa&theme=github_dark)](https://github.com/AnasKhamaysa)
+
+[![Top languages by repository](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AnasKhamaysa&theme=github_dark)](https://github.com/AnasKhamaysa?tab=repositories)
+[![Contribution statistics](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnasKhamaysa&theme=github_dark)](https://github.com/AnasKhamaysa)
+
+</div>
 
 ---
 
-## 🌐 Social Media
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnasKhamaysa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-a-a-khamaysa-1a17b33a6)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/anas.ahmad.khamaysa)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anas.__.v.i.p/)
-[![X](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/USERNAME)
+<div align="center">
 
----
+**Let's connect.** Open to collaboration, learning, and building meaningful projects.
 
-## 🎯 Goals
-- Deepen my knowledge in **cyber security** and **information security**  
-- Build security-focused tools and projects  
-- Learn secure coding and vulnerability analysis  
-- Improve penetration testing and network security skills  
+[LinkedIn](https://www.linkedin.com/in/anas-a-a-khamaysa-1a17b33a6) · [GitHub](https://github.com/AnasKhamaysa)
 
----
-
-# 📁 Featured Projects
-
-### 🔐 **1. Password Strength Analyzer**
-A tool that tests password security using rules & entropy checks.  
-**Tech:** Python, Regex, OWASP Guidelines  
-➡️ *Repo:* (Add link)
-
----
-
-### 🛡️ **2. Simple Firewall Log Analyzer**
-Reads log files and detects suspicious IP behavior.  
-**Tech:** Python, Log Parsing, Cybersecurity Basics  
-➡️ *Repo:* (Add link)
-
----
-
-### 🌐 **3. Personal Portfolio Website**
-A responsive portfolio website to showcase my work.  
-**Tech:** HTML, CSS, JavaScript, PHP
-➡️ *Repo:* (https://github.com/AnasKhamaysa/portfolio.git)
-
----
-
-## 📊 GitHub Stats (Working)
-
-### 🔥 GitHub Streak
-![](https://streak-stats.demolab.com?user=AnasKhamaysa&theme=tokyonight)
-
-### 📈 Summary Stats
-![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AnasKhamaysa&theme=github_dark)
-
-### 🧠 Most Used Languages
-![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AnasKhamaysa&theme=github_dark)
-
-### 📋 Profile Details
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AnasKhamaysa&theme=github_dark)
-
----
-
-## 📫 Contact
-Feel free to reach out if you want to collaborate or connect!
+</div>
